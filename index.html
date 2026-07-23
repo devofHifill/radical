@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Radical Motorsports</title>
+  <meta name="description"
+    content="Radical Motorsports is an elite automotive atelier for luxury vehicle transformations — body kits, dry carbon, forged wheels, bespoke interiors, and performance tuning. Bespoke builds for those who demand more." />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#0B0B0C" />
+
+  <link rel="icon"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230B0B0C'/%3E%3Ctext x='16' y='23' font-family='Arial,sans-serif' font-weight='800' font-size='19' fill='%23DB4A26' text-anchor='middle'%3ER%3C/text%3E%3C/svg%3E" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Radical Motorsports — Engineering Extraordinary" />
+  <meta property="og:description"
+    content="Bespoke automotive transformations for those who demand more. Body, carbon, power, and craft — engineered without compromise." />
+  <meta property="og:image" content="assets/images/projects/build-obsidian.webp" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700;800;900&family=Inter:wght@300;400;500&family=Space+Mono:wght@400;700&display=swap"
+    rel="stylesheet" />
+
+  <!-- PROD: minified bundle (build with build.mjs). DEV: swap to the three source files. -->
+  <link rel="stylesheet" href="css/app.min.css" />
+
+  <!-- Structured data -->
+  <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "AutoBodyShop",
+        "name": "Radical Motorsports",
+        "description": "Elite automotive atelier for luxury vehicle transformations, carbon aero, forged wheels, bespoke interiors, and performance tuning.",
+        "slogan": "Engineering Extraordinary",
+        "areaServed": ["Global", "Private Commission"]
+      }
+    </script>
+</head>
+
+<body data-loading="true">
+  <!-- Custom cursor -->
+  <div class="cursor" aria-hidden="true">
+    <span class="cursor__ring"></span>
+    <span class="cursor__dot"></span>
+  </div>
+
+  <!-- PRELOADER -->
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader__inner">
+      <svg class="preloader__ring" viewBox="0 0 200 200" aria-hidden="true">
+        <circle class="preloader__track" cx="100" cy="100" r="86" />
+        <circle class="preloader__progress" cx="100" cy="100" r="86" />
+      </svg>
+      <div class="preloader__center">
+        <span class="preloader__logo">Radical<b>/</b>Motorsports</span>
+        <span class="preloader__count"><span id="preloaderNum">0</span>%</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- HEADER -->
+  <header class="header" id="header">
+    <div class="header__inner">
+      <a class="logo" href="index.html" aria-label="Radical Motorsports — home">Radical<b>/</b>Motorsports</a>
+      <nav class="nav" aria-label="Primary">
+        <ul class="nav__list">
+          <li class="nav__item"><a class="nav__link nav__link--active" href="index.html">Home</a></li>
+          <li class="nav__item"><a class="nav__link" href="#">Builds</a></li>
+          <li class="nav__item"><a class="nav__link" href="#">Services</a></li>
+          <li class="nav__item"><a class="nav__link" href="#">Gallery</a></li>
+          <li class="nav__item"><a class="nav__link" href="#">Journal</a></li>
+          <li class="nav__item"><a class="nav__link" href="#">About</a></li>
+          <li class="nav__item"><a class="nav__link" href="#">Contact</a></li>
+          
+          
+          
+          <!--          <li class="nav__item"><a class="nav__link" href="builds.html">Builds</a></li>-->
+          <!--<li class="nav__item"><a class="nav__link" href="services.html">Services</a></li>-->
+          <!--<li class="nav__item"><a class="nav__link" href="gallery.html">Gallery</a></li>-->
+          <!--<li class="nav__item"><a class="nav__link" href="journal.html">Journal</a></li>-->
+          <!--<li class="nav__item"><a class="nav__link" href="about.html">About</a></li>-->
+          <!--<li class="nav__item"><a class="nav__link" href="contact.html">Contact</a></li>-->
+        </ul>
+      </nav>
+      <button class="nav__toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">Menu</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO — video background -->
+    <section class="hero" id="top">
+      <div class="hero__media">
+        <video class="hero__video" data-hero data-playlist="assets/videos/hero.mp4,assets/videos/hero2.mp4"
+          poster="assets/videos/hero-poster.jpg" src="assets/videos/hero.mp4"
+          autoplay muted playsinline preload="metadata"></video>
+      </div>
+      <div class="hero__vignette"></div>
+      <div class="hero__content">
+        <p class="hero__eyebrow">Performance Atelier · Carbon Division · Est. 2026</p>
+        <h1 class="hero__headline">Radical<span class="accent">Motorsports.</span></h1>
+        <p class="hero__tagline">Bespoke automotive transformations for those who demand more — body, carbon, power, and
+          craft, engineered without compromise.</p>
+        <div class="hero__cta">
+          <a class="btn btn--primary" href="builds.html">Explore Builds <span class="arw">&rarr;</span></a>
+          <a class="btn btn--ghost" href="contact.html">Book Consultation</a>
+        </div>
+      </div>
+      <div class="hero__cue" aria-hidden="true">
+        <svg class="hero__cue-ring" viewBox="0 0 110 110">
+          <defs>
+            <path id="cueCircle" d="M55,55 m-40,0 a40,40 0 1,1 80,0 a40,40 0 1,1 -80,0" />
+          </defs>
+          <text>
+            <textPath href="#cueCircle" startOffset="0%">SCROLL · SCROLL · SCROLL · SCROLL · </textPath>
+          </text>
+        </svg>
+        <span class="hero__mouse"><span class="hero__mouse-dot"></span></span>
+      </div>
+    </section>
+
+    <!-- FEATURED BUILDS -->
+    <section class="section projects" id="builds">
+      <div class="section__head reveal">
+        <p class="eyebrow">Featured Builds</p>
+        <h2 class="section__title">Transformations,<br />not modifications.</h2>
+        <p class="section__sub">Each build begins with an exceptional machine and ends as a singular statement —
+          authored, not assembled.</p>
+      </div>
+      <div class="projects__list">
+
+        <a class="card reveal" href="project.html" aria-label="Project Obsidian — McLaren 720S">
+          <div class="card__media">
+            <img src="assets/images/projects/build-obsidian.webp"
+              srcset="assets/images/projects/build-obsidian.webp 1400w" sizes="(max-width: 860px) 100vw, 1320px"
+              alt="Blacked-out McLaren 720S front detail — Project Obsidian" width="1400" height="788" loading="lazy"
+              decoding="async" />
+            <span class="card__badge">Before → After</span>
+            <span class="card__overlay"></span>
+            <div class="card__specs">
+              <div>
+                <div class="v">+310</div>
+                <div class="k">BHP</div>
+              </div>
+              <div>
+                <div class="v">2.7s</div>
+                <div class="k">0–100</div>
+              </div>
+              <div>
+                <div class="v">Dry</div>
+                <div class="k">Carbon</div>
+              </div>
+            </div>
+            <span class="card__explore">View Build &rarr;</span>
+          </div>
+          <div class="card__caption">
+            <h3 class="card__title">Project Obsidian</h3>
+            <span class="card__meta">McLaren 720S · Full Carbon Programme</span>
+          </div>
+        </a>
+
+        <a class="card reveal" href="project.html" aria-label="Widebody Huracán">
+          <div class="card__media">
+            <img src="assets/images/projects/build-widebody.webp"
+              srcset="assets/images/projects/build-widebody.webp 1400w" sizes="(max-width: 860px) 100vw, 660px"
+              alt="Silver Lamborghini Huracán rear at dusk — widebody build" width="1400" height="788" loading="lazy"
+              decoding="async" />
+            <span class="card__badge">Before → After</span>
+            <span class="card__overlay"></span>
+            <div class="card__specs">
+              <div>
+                <div class="v">+180</div>
+                <div class="k">BHP</div>
+              </div>
+              <div>
+                <div class="v">22&Prime;</div>
+                <div class="k">Forged</div>
+              </div>
+            </div>
+            <span class="card__explore">View Build &rarr;</span>
+          </div>
+          <div class="card__caption">
+            <h3 class="card__title">Widebody Huracán</h3>
+            <span class="card__meta">Lamborghini · Aero &amp; Forged</span>
+          </div>
+        </a>
+
+        <a class="card reveal" href="project.html" aria-label="Molten Series">
+          <div class="card__media">
+            <img src="assets/images/projects/build-molten.webp" srcset="assets/images/projects/build-molten.webp 1400w"
+              sizes="(max-width: 860px) 100vw, 660px"
+              alt="Lamborghini rear taillight with molten glow — Molten Series build" width="1400" height="788"
+              loading="lazy" decoding="async" />
+            <span class="card__badge">Signature</span>
+            <span class="card__overlay"></span>
+            <div class="card__specs">
+              <div>
+                <div class="v">OLED</div>
+                <div class="k">Lighting</div>
+              </div>
+              <div>
+                <div class="v">Titan</div>
+                <div class="k">Exhaust</div>
+              </div>
+            </div>
+            <span class="card__explore">View Build &rarr;</span>
+          </div>
+          <div class="card__caption">
+            <h3 class="card__title">Molten Series</h3>
+            <span class="card__meta">Rear Signature · Carbon Diffuser</span>
+          </div>
+        </a>
+
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="section services" id="services">
+      <div class="section__head section__head--center reveal">
+        <p class="eyebrow">What We Engineer</p>
+        <h2 class="section__title">Six disciplines. <span class="heat">One standard.</span></h2>
+      </div>
+      <div class="services__grid">
+        <div class="service reveal"><span class="service__no">01</span>
+          <h3 class="service__title">Body Kits &amp; Aero</h3>
+          <p class="service__text">Sculpted widebody and aero programmes — every panel authored for stance, downforce,
+            and unmistakable presence.</p>
+        </div>
+        <div class="service reveal"><span class="service__no">02</span>
+          <h3 class="service__title">Carbon Fibre</h3>
+          <p class="service__text">Autoclaved dry-carbon hoods, diffusers, and splitters. Weight down, downforce up,
+            every weave aligned by hand.</p>
+        </div>
+        <div class="service reveal"><span class="service__no">03</span>
+          <h3 class="service__title">Performance Tuning</h3>
+          <p class="service__text">Bespoke ECU calibration, forced induction, and exhaust — validated power delivered
+            with factory-grade reliability.</p>
+        </div>
+        <div class="service reveal"><span class="service__no">04</span>
+          <h3 class="service__title">Forged Wheels</h3>
+          <p class="service__text">Monoblock and multi-piece forged wheels, engineered to spec — lighter, stronger, and
+            finished to your palette.</p>
+        </div>
+        <div class="service reveal"><span class="service__no">05</span>
+          <h3 class="service__title">Custom Interiors</h3>
+          <p class="service__text">Coach-level cabins in leather, Alcantara, and carbon — stitched by hand and tuned to
+            the owner's proportions.</p>
+        </div>
+        <div class="service reveal"><span class="service__no">06</span>
+          <h3 class="service__title">Vehicle Restyling</h3>
+          <p class="service__text">Full colour changes, blackout packages, and PPF — a complete restyle executed to
+            concours finish.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- SHOWCASE — horizontal scroll gallery -->
+  <section class="showcase" id="showcase">
+    <div class="showcase__head reveal">
+      <p class="eyebrow">Vehicle Showcase</p>
+      <h2 class="section__title">The details decide it.</h2>
+    </div>
+    <div class="showcase__track">
+      <div class="shot reveal"><img src="assets/images/projects/shot-carbon-hood.webp"
+          alt="Carbon fibre engine cover detail" width="1200" height="800" loading="lazy" decoding="async" /><span
+          class="shot__label">Dry Carbon · Engine Cover</span></div>
+      <div class="shot reveal"><img src="assets/images/projects/build-molten.webp"
+          alt="Molten taillight signature detail" width="1400" height="788" loading="lazy" decoding="async" /><span
+          class="shot__label">Signature · Molten Light</span></div>
+      <div class="shot reveal"><img src="assets/images/projects/shot-huracan.webp"
+          alt="Lamborghini Huracán rear three-quarter" width="1200" height="800" loading="lazy" decoding="async" /><span
+          class="shot__label">Widebody · Rear Quarter</span></div>
+      <div class="shot reveal"><img src="assets/images/projects/shot-exhaust.webp"
+          alt="Carbon diffuser and exhaust detail" width="1200" height="800" loading="lazy" decoding="async" /><span
+          class="shot__label">Titanium · Exhaust</span></div>
+      <div class="shot reveal"><img src="assets/images/projects/shot-wing.webp" alt="Rear wing silhouette" width="1200"
+          height="800" loading="lazy" decoding="async" /><span class="shot__label">Aero · Rear Wing</span></div>
+      <div class="shot reveal"><img src="assets/images/projects/shot-fuelcap.webp" alt="Carbon fibre fuel filler detail"
+          width="1200" height="800" loading="lazy" decoding="async" /><span class="shot__label">Carbon · Filler
+          Detail</span></div>
+      <div class="shot reveal"><img src="assets/images/projects/shot-ferrari.webp" alt="Ferrari rear detail"
+          width="1200" height="800" loading="lazy" decoding="async" /><span class="shot__label">Restyle · Rosso
+          Programme</span></div>
+    </div>
+    <p class="showcase__hint">Drag / scroll to explore &rarr;</p>
+  </section>
+
+  <!-- WHY CHOOSE US -->
+  <section class="section" id="why">
+    <div class="section__head section__head--center reveal">
+      <p class="eyebrow">Why Radical Motorsports</p>
+      <h2 class="section__title">Built to a global standard.</h2>
+    </div>
+    <div class="pillars">
+      <div class="pillar reveal">
+        <div class="pillar__no">01</div>
+        <h3 class="pillar__title">Master Craftsmanship</h3>
+        <p class="pillar__text">Coachbuilders and fabricators with motorsport pedigree — hands that have shaped hundreds
+          of one-off builds.</p>
+      </div>
+      <div class="pillar reveal">
+        <div class="pillar__no">02</div>
+        <h3 class="pillar__title">Premium Materials</h3>
+        <p class="pillar__text">Aerospace dry carbon, forged alloys, and the finest hides — sourced with provenance,
+          finished without compromise.</p>
+      </div>
+      <div class="pillar reveal">
+        <div class="pillar__no">03</div>
+        <h3 class="pillar__title">Performance Engineering</h3>
+        <p class="pillar__text">Every power figure validated on the dyno and the road. We publish real numbers, not
+          marketing ones.</p>
+      </div>
+      <div class="pillar reveal">
+        <div class="pillar__no">04</div>
+        <h3 class="pillar__title">Personalised Design</h3>
+        <p class="pillar__text">A dedicated design lead per commission. Your build is drawn, rendered, and agreed before
+          a single panel is cut.</p>
+      </div>
+      <div class="pillar reveal">
+        <div class="pillar__no">05</div>
+        <h3 class="pillar__title">Global Standards</h3>
+        <p class="pillar__text">TÜV-minded engineering, worldwide logistics, and full documentation — a build that
+          travels and holds its value.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="section" id="testimonials">
+    <div class="section__head section__head--center reveal">
+      <p class="eyebrow">Client Testimonials</p>
+      <h2 class="section__title">Owners, not customers.</h2>
+    </div>
+    <div class="quotes">
+      <div class="quote reveal">
+        <div class="quote__mark">&ldquo;</div>
+        <p class="quote__text">They didn't modify my car. They authored it. It stops rooms — and it still drives like it
+          left the factory.</p>
+        <div class="quote__who">R.K. · Collector · Geneva</div>
+      </div>
+      <div class="quote reveal">
+        <div class="quote__mark">&ldquo;</div>
+        <p class="quote__text">The rendering they presented was exactly the car I received. Nothing lost in translation.
+          Flawless process.</p>
+        <div class="quote__who">A.M. · Founder · Dubai</div>
+      </div>
+      <div class="quote reveal">
+        <div class="quote__mark">&ldquo;</div>
+        <p class="quote__text">Real power, real numbers, and a finish I'd put against any factory special. Worth every
+          month of the wait.</p>
+        <div class="quote__who">D.S. · Enthusiast · London</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA — Consultation -->
+  <section class="cta" id="consultation">
+    <img class="cta__bg" src="assets/images/projects/cta-carbon.webp" alt="" width="1600" height="900" loading="lazy"
+      decoding="async" />
+    <div class="cta__overlay"></div>
+    <div class="cta__glow"></div>
+    <div class="cta__inner reveal">
+      <p class="eyebrow cta__eyebrow">Begin Your Build</p>
+      <h2 class="cta__title">Book the build.<br />Engineer the <span class="heat">extraordinary.</span></h2>
+      <p class="cta__sub">A private consultation with the atelier — bring the vehicle and the vision. Limited
+        commissions accepted each year.</p>
+      <a class="btn btn--primary" href="contact.html" style="font-size:13px;padding:18px 40px">Book Consultation <span class="arw">&rarr;</span></a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__top">
+        <h2 class="footer__heading">Radical<br /><span class="heat">Motor<br>sports.</span></h2>
+        <div class="footer__cols">
+          <div class="footer__col">
+            <h3 class="footer__col-head">Atelier</h3>
+            <ul>
+              <li><a class="footer__link" href="services.html">Body &amp; Aero</a></li>
+              <li><a class="footer__link" href="services.html">Carbon Fibre</a></li>
+              <li><a class="footer__link" href="services.html">Performance Tuning</a></li>
+              <li><a class="footer__link" href="services.html">Forged Wheels</a></li>
+            </ul>
+          </div>
+          <div class="footer__col">
+            <h3 class="footer__col-head">Explore</h3>
+            <ul>
+              <li><a class="footer__link" href="builds.html">Featured Builds</a></li>
+              <li><a class="footer__link" href="gallery.html">Gallery</a></li>
+              <li><a class="footer__link" href="about.html">Why Radical Motorsports</a></li>
+              <li><a class="footer__link" href="index.html#testimonials">Testimonials</a></li>
+            </ul>
+          </div>
+          <div class="footer__col">
+            <h3 class="footer__col-head">Contact</h3>
+            <ul>
+              <li><a class="footer__link" href="mailto:atelier@radicalmotorsports.example">atelier@radicalmotorsports.example</a></li>
+              <li><a class="footer__link" href="contact.html">Book a consultation</a></li>
+              <li><a class="footer__link" href="contact.html">By appointment only</a></li>
+            </ul>
+          </div>
+          <div class="footer__col">
+            <h3 class="footer__col-head">The Journal</h3>
+            <p style="font-size:13px;color:var(--platinum-dim);line-height:1.6">Builds, engineering notes, and launches
+              — direct to your inbox.</p>
+            <form class="newsletter" onsubmit="return false">
+              <input type="email" placeholder="Email address" aria-label="Email address" />
+              <button class="btn btn--primary" type="submit" style="padding:10px 16px;font-size:10px">Join</button>
+            </form>
+          </div>
+        </div>
+      </div>
+      <div class="footer__divider"></div>
+      <div class="footer__bottom">
+        <span class="footer__logo">Radical<b>/</b>Motorsports</span>
+        <div class="footer__socials">
+          <a href="#top">Instagram</a><a href="#top">YouTube</a><a href="#top">LinkedIn</a>
+        </div>
+        <p class="footer__copy">&copy; <span id="year">2026</span> Radical Motorsports. All rights reserved.<br />A concept
+          experience by <a href="https://filldesigngroup.com" target="_blank" rel="noopener">Fill Design Group</a>.
+          Media: Pexels.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- BOOKING NUDGE -->
+  <!--<aside class="nudge" id="nudge" aria-live="polite">-->
+  <!--  <span class="nudge__wave" aria-hidden="true">👋</span>-->
+  <!--  <div class="nudge__body">-->
+  <!--    <p class="nudge__title">Hey — you like it?</p>-->
+  <!--    <p class="nudge__text">Let's engineer your build. Book a private, no-obligation consultation.</p>-->
+  <!--    <a class="nudge__cta" href="contact.html">Book now &rarr;</a>-->
+  <!--  </div>-->
+  <!--  <button class="nudge__close" id="nudgeClose" aria-label="Dismiss">&times;</button>-->
+  <!--</aside>-->
+
+  <!-- SCRIPTS -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+  <!-- PROD bundle (build.mjs). DEV: main.js, gsap.js, smoothScroll.js, cursor.js, preloader.js in that order. -->
+  <script src="js/app.min.js" defer></script>
+</body>
+
+</html>

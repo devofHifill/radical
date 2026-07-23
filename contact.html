@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact &amp; Booking — Radical Motorsports</title>
+  <meta name="description" content="Book a private consultation with Radical Motorsports. Tell us the vehicle and the vision — limited commissions accepted each year." />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#0B0B0C" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230B0B0C'/%3E%3Ctext x='16' y='23' font-family='Arial,sans-serif' font-weight='800' font-size='19' fill='%23DB4A26' text-anchor='middle'%3ER%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700;800;900&family=Inter:wght@300;400;500&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/app.min.css" />
+</head>
+
+<body data-loading="true">
+  <div class="cursor" aria-hidden="true"><span class="cursor__ring"></span><span class="cursor__dot"></span></div>
+
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader__inner">
+      <svg class="preloader__ring" viewBox="0 0 200 200" aria-hidden="true">
+        <circle class="preloader__track" cx="100" cy="100" r="86" />
+        <circle class="preloader__progress" cx="100" cy="100" r="86" />
+      </svg>
+      <div class="preloader__center">
+        <span class="preloader__logo">Radical<b>/</b>Motorsports</span>
+        <span class="preloader__count"><span id="preloaderNum">0</span>%</span>
+      </div>
+    </div>
+  </div>
+
+  <header class="header is-solid" id="header">
+    <div class="header__inner">
+      <a class="logo" href="index.html" aria-label="Radical Motorsports — home">Radical<b>/</b>Motorsports</a>
+      <nav class="nav" aria-label="Primary">
+        <ul class="nav__list">
+          <li class="nav__item"><a class="nav__link" href="index.html">Home</a></li>
+          <li class="nav__item"><a class="nav__link" href="builds.html">Builds</a></li>
+          <li class="nav__item"><a class="nav__link" href="services.html">Services</a></li>
+          <li class="nav__item"><a class="nav__link" href="gallery.html">Gallery</a></li>
+          <li class="nav__item"><a class="nav__link" href="journal.html">Journal</a></li>
+          <li class="nav__item"><a class="nav__link" href="about.html">About</a></li>
+          <li class="nav__item"><a class="nav__link nav__link--active" href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="nav__toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">Menu</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="pagehero" id="top">
+      <div class="pagehero__inner">
+        <p class="pagehero__crumb"><a href="index.html">Home</a> / Contact</p>
+        <h1 class="pagehero__title">Book a <span class="heat">consultation.</span></h1>
+        <p class="pagehero__sub">Tell us the vehicle and the vision. We accept a limited number of commissions each year, and every enquiry is answered by a named specialist — in complete discretion.</p>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:clamp(3rem,5vw,4rem)">
+      <div class="contact-grid">
+        <form class="cform reveal" onsubmit="event.preventDefault(); var s=document.getElementById('formStatus'); s.style.display='block';">
+          <div class="field-row">
+            <div class="field"><label for="fn">Full name</label><input class="inp" id="fn" type="text" placeholder="Your name" required /></div>
+            <div class="field"><label for="em">Email</label><input class="inp" id="em" type="email" placeholder="you@email.com" required /></div>
+          </div>
+          <div class="field-row">
+            <div class="field"><label for="ph">Phone</label><input class="inp" id="ph" type="tel" placeholder="+1 000 000 0000" /></div>
+            <div class="field"><label for="rg">Region</label><input class="inp" id="rg" type="text" placeholder="City / Country" /></div>
+          </div>
+          <div class="field-row">
+            <div class="field"><label for="vh">Your vehicle</label><input class="inp" id="vh" type="text" placeholder="e.g. McLaren 720S, 2024" required /></div>
+            <div class="field"><label for="bd">Budget band</label><input class="inp" id="bd" type="text" placeholder="e.g. $50k – $150k" /></div>
+          </div>
+          <div class="field"><label for="ms">The vision</label><textarea class="inp" id="ms" placeholder="Tell us what you want this car to become — aero, carbon, power, interior, restyle…"></textarea></div>
+          <button class="btn btn--primary" type="submit" style="align-self:flex-start;font-size:12px;padding:16px 34px">Submit Enquiry <span class="arw">&rarr;</span></button>
+          <p id="formStatus" style="display:none;font-family:var(--font-mono);font-size:12px;letter-spacing:0.08em;color:var(--heat-bright)">Thank you — your enquiry has been received. A specialist will be in touch within one business day. <em style="color:var(--steel)">(Demo form — not yet wired to a backend.)</em></p>
+        </form>
+
+        <aside class="contact-aside reveal">
+          <div class="contact-aside__block">
+            <div class="contact-aside__k">Direct</div>
+            <div class="contact-aside__v"><a href="mailto:atelier@radicalmotorsports.example">atelier@radicalmotorsports.example</a></div>
+          </div>
+          <div class="contact-aside__block">
+            <div class="contact-aside__k">Prefer a call?</div>
+            <div class="contact-aside__v">Schedule a private, no-obligation consultation directly.<br /><a href="https://calendly.com/filldesignprojects/radical-motorsports-consultation" target="_blank" rel="noopener">Book via Calendly &rarr;</a></div>
+          </div>
+          <div class="contact-aside__block">
+            <div class="contact-aside__k">The Atelier</div>
+            <div class="contact-aside__v">By appointment only.<br />Worldwide delivery &amp; logistics.</div>
+          </div>
+          <div class="contact-aside__block">
+            <div class="contact-aside__k">Capacity</div>
+            <div class="contact-aside__v">12 commissions accepted per year. Enquire early to secure a build slot.</div>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__top">
+        <h2 class="footer__heading">Radical<br /><span class="heat">Motorsports.</span></h2>
+        <div class="footer__cols">
+          <div class="footer__col">
+            <h3 class="footer__col-head">Atelier</h3>
+            <ul>
+              <li><a class="footer__link" href="services.html">Body &amp; Aero</a></li>
+              <li><a class="footer__link" href="services.html">Carbon Fibre</a></li>
+              <li><a class="footer__link" href="services.html">Performance Tuning</a></li>
+              <li><a class="footer__link" href="services.html">Forged Wheels</a></li>
+            </ul>
+          </div>
+          <div class="footer__col">
+            <h3 class="footer__col-head">Explore</h3>
+            <ul>
+              <li><a class="footer__link" href="builds.html">Featured Builds</a></li>
+              <li><a class="footer__link" href="gallery.html">Gallery</a></li>
+              <li><a class="footer__link" href="about.html">Why Radical Motorsports</a></li>
+              <li><a class="footer__link" href="journal.html">Journal</a></li>
+            </ul>
+          </div>
+          <div class="footer__col">
+            <h3 class="footer__col-head">Contact</h3>
+            <ul>
+              <li><a class="footer__link" href="mailto:atelier@radicalmotorsports.example">atelier@radicalmotorsports.example</a></li>
+              <li><a class="footer__link" href="contact.html">Book a consultation</a></li>
+              <li><a class="footer__link" href="contact.html">By appointment only</a></li>
+            </ul>
+          </div>
+          <div class="footer__col">
+            <h3 class="footer__col-head">The Journal</h3>
+            <p style="font-size:13px;color:var(--platinum-dim);line-height:1.6">Builds, engineering notes, and launches — direct to your inbox.</p>
+            <form class="newsletter" onsubmit="return false">
+              <input type="email" placeholder="Email address" aria-label="Email address" />
+              <button class="btn btn--primary" type="submit" style="padding:10px 16px;font-size:10px">Join</button>
+            </form>
+          </div>
+        </div>
+      </div>
+      <div class="footer__divider"></div>
+      <div class="footer__bottom">
+        <span class="footer__logo">Radical<b>/</b>Motorsports</span>
+        <div class="footer__socials"><a href="#top">Instagram</a><a href="#top">YouTube</a><a href="#top">LinkedIn</a></div>
+        <p class="footer__copy">&copy; <span id="year">2026</span> Radical Motorsports. All rights reserved.<br />A concept experience by <a href="https://filldesigngroup.com" target="_blank" rel="noopener">Fill Design Group</a>. Media: Pexels.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+  <script src="js/app.min.js" defer></script>
+</body>
+
+</html>

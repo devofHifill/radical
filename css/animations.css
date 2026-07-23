@@ -1,0 +1,95 @@
+/* =====================================================================
+   SMART BUILDERS — animations.css
+   Reveal states, keyframes, motion fallbacks.
+   ===================================================================== */
+
+/* ---------- Scroll reveal base state (GSAP animates to visible) ---------- */
+.reveal {
+  opacity: 0;
+  transform: translateY(28px);
+  will-change: opacity, transform;
+}
+
+/* ---------- Hero intro state (GSAP animates to visible) ---------- */
+.hero__eyebrow,
+.hero__headline,
+.hero__tagline,
+.hero__cta,
+.hero__cue {
+  opacity: 0;
+}
+
+/* ---------- Hero image slow zoom (Ken Burns) ---------- */
+@keyframes heroZoom {
+  from { transform: scale(1.02); }
+  to { transform: scale(1.12); }
+}
+
+/* ---------- Scroll cue rotation ---------- */
+@keyframes cueSpin {
+  to { transform: rotate(360deg); }
+}
+
+.hero__cue-ring {
+  transform-origin: 50% 50%;
+  animation: cueSpin 16s linear infinite;
+}
+
+/* ---------- Scroll cue mouse dot ---------- */
+@keyframes scrollDot {
+  0% { transform: translateY(0); opacity: 1; }
+  50% { transform: translateY(7px); opacity: 0.35; }
+  100% { transform: translateY(0); opacity: 1; }
+}
+
+.hero__mouse-dot {
+  animation: scrollDot 1.7s ease-in-out infinite;
+}
+
+/* ---------- Preloader fade-out helper (applied by JS) ---------- */
+.preloader.is-hidden {
+  opacity: 0;
+  transition: opacity 0.8s var(--ease-luxe);
+}
+
+/* =====================================================================
+   FAIL-OPEN: if JS never runs, show everything
+   ===================================================================== */
+.no-js .reveal,
+.no-js .hero__eyebrow,
+.no-js .hero__headline,
+.no-js .hero__tagline,
+.no-js .hero__cta,
+.no-js .hero__cue {
+  opacity: 1;
+  transform: none;
+}
+
+.no-js .preloader { display: none; }
+
+/* =====================================================================
+   REDUCED MOTION
+   ===================================================================== */
+@media (prefers-reduced-motion: reduce) {
+  .reveal,
+  .hero__eyebrow,
+  .hero__headline,
+  .hero__tagline,
+  .hero__cta,
+  .hero__cue {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+
+  .hero__cue-ring,
+  .hero__mouse-dot {
+    animation: none !important;
+  }
+
+  .hero__img {
+    animation: none !important;
+    transform: none !important;
+  }
+
+  html { scroll-behavior: auto; }
+}

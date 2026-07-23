@@ -1,0 +1,116 @@
+/* =====================================================================
+   SMART BUILDERS — responsive.css
+   Mobile-first. Most type scales fluidly via clamp() in style.css;
+   these queries handle structural changes (nav, footer grid, hero).
+   ===================================================================== */
+
+/* ---------- Base (≤ 767px : phones) : nav collapses ---------- */
+.nav { display: none; }
+.nav__toggle { display: block; }
+
+.footer__cols { grid-template-columns: repeat(2, 1fr); }
+
+.footer__bottom { text-align: center; }
+
+/* Mobile nav open state (toggled by main.js) */
+.nav.is-open {
+  display: block;
+  position: fixed;
+  inset: var(--header-h) 0 0 0;
+  background: rgba(11, 11, 12, 0.98);
+  backdrop-filter: blur(14px);
+  padding: 2.5rem 1.75rem;
+}
+
+.nav.is-open .nav__list {
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.75rem;
+}
+
+.nav.is-open .nav__link {
+  color: var(--platinum);
+  padding-left: 0;
+  font-size: 15px;
+  letter-spacing: 0.16em;
+}
+
+.nav.is-open .nav__dropdown {
+  position: static;
+  transform: none;
+  opacity: 1;
+  visibility: visible;
+  border: none;
+  box-shadow: none;
+  background: transparent;
+  backdrop-filter: none;
+  padding: 0 0 0 1rem;
+}
+
+/* ---------- ≥ 480px (large phones) ---------- */
+@media (min-width: 480px) {
+  .footer__cols { gap: 3rem 2.5rem; }
+}
+
+/* ---------- ≥ 576px ---------- */
+@media (min-width: 576px) {
+  .card__caption { padding-bottom: 1.5rem; }
+  .services__grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+/* ---------- ≥ 768px (tablet) : restore desktop nav ---------- */
+@media (min-width: 768px) {
+  .nav { display: block; }
+  .nav .nav__list { flex-direction: row; }
+  .nav__toggle { display: none; }
+
+  .services__grid { grid-template-columns: repeat(3, 1fr); }
+
+  .footer__cols { grid-template-columns: repeat(4, 1fr); }
+
+  .footer__bottom {
+    flex-direction: row;
+    justify-content: space-between;
+    text-align: left;
+  }
+
+  .footer__copy { text-align: right; }
+}
+
+/* ---------- ≥ 992px ---------- */
+@media (min-width: 992px) {
+  .footer__top { flex-direction: row; gap: 4rem; }
+  .footer__heading { width: 34%; flex-shrink: 0; }
+  .footer__cols { flex: 1; }
+}
+
+/* ---------- ≥ 1024px ---------- */
+@media (min-width: 1024px) {
+  :root { --header-h: 80px; }
+}
+
+/* ---------- ≥ 1280px ---------- */
+@media (min-width: 1280px) {
+  .section { padding-left: 2.5rem; padding-right: 2.5rem; }
+}
+
+/* ---------- ≥ 1440px ---------- */
+@media (min-width: 1440px) {
+  .hero__tagline { letter-spacing: 0.1em; }
+}
+
+/* ---------- ≥ 1600px ---------- */
+@media (min-width: 1600px) {
+  :root { --container: 1480px; }
+}
+
+/* ---------- ≥ 1920px (large desktop) ---------- */
+@media (min-width: 1920px) {
+  :root { --container: 1560px; }
+  .section { padding-top: 9rem; padding-bottom: 9rem; }
+}
+
+/* ---------- Touch devices: disable custom cursor ---------- */
+@media (hover: none), (pointer: coarse) {
+  .cursor { display: none; }
+}
